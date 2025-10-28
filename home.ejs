@@ -1,0 +1,26 @@
+<%- include('partials_header') %>
+<section class="hero">
+  <div class="hero-left">
+    <h1>Welcome to Custom Bloom Creations</h1>
+    <p class="lead">Personalized coloring books for birthdays, gifts, and special moments. Handcrafted keepsakes your family will cherish.</p>
+    <div class="cta-row">
+      <a class="btn" href="/order">Order Now</a>
+      <a class="btn ghost" href="#delivery">Learn More</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="/public/hero_sample.png" alt="Sample coloring book">
+  </div>
+</section>
+
+<section id="delivery" class="info">
+  <h2>Delivery Areas</h2>
+  <p>Delivery available in: <strong><%= deliveryAreas.join(', ') %></strong></p>
+  <p>Turnaround: <%= turnaround %></p>
+</section>
+
+<section class="contact-cta">
+  <h3>Questions?</h3>
+  <p>Contact us at <a href="mailto:CustomBloomCreations@gmail.com">CustomBloomCreations@gmail.com</a> or use our <a href="/contact">contact form</a>.</p>
+</section>
+<%- include('partials_footer') %>

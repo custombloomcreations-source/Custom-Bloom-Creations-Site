@@ -1,0 +1,27 @@
+<%- include('partials_header') %>
+<h2>Place an Order</h2>
+<form method="POST" action="/order">
+  <label>Your name: <input name="name" required></label>
+  <label>Email: <input type="email" name="email" required></label>
+  <label>Phone: <input name="phone" required></label>
+  <label>Occasion / Theme: <input name="theme"></label>
+  <label>Budget: <input name="budget"></label>
+  <label>Date needed: <input type="date" name="dateNeeded"></label>
+  <label>Pickup or Delivery:
+    <select name="pickupOrDelivery">
+      <option value="pickup">Pickup (no fee)</option>
+      <option value="delivery">Delivery</option>
+    </select>
+  </label>
+  <label>ZIP (if delivery): <input name="zip"></label>
+  <label>Additional notes: <textarea name="notes"></textarea></label>
+
+  <hr>
+  <h3>Deposit</h3>
+  <p>Deposit: <strong>$<%= depositAmount %></strong></p>
+  <a class="btn" href="https://cash.app/$CustomBloomCreations" target="_blank">Pay $<%= depositAmount %> via Cash App</a>
+  <p class="muted">After payment, please reply to your confirmation email or upload proof when prompted (in the full app).</p>
+
+  <button class="btn">Submit Order</button>
+</form>
+<%- include('partials_footer') %>
